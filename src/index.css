@@ -11,3 +11,27 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.nav-link{
+  margin-left: 20px;
+  
+}
+
+#supportHero{
+  background-color:rgb(60, 126, 212);
+  color:white;
+}
+#supportWrapper{
+  display:flex;
+  justify-content: space-between;
+}
+#supportHero a{
+  color:white;
+}
+#supportHero input{
+  padding: 15px 10px;
+  width: 87%;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+}
